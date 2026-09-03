@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 Full-Stack Developer | B.Tech Computer Engineering (CGPA 9.0)<br><br>Hands-on experience in Flutter, Firebase, Node.js, Express, MongoDB, and RESTful APIs.  <br>Worked on real-world projects like SalonXTracker, Meal Magic, and Nyaya Assistant (SIH 2023), covering authentication, CRUD operations, reporting, and performance optimization.<br><br>I believe good code should be simple, scalable, and meaningful.<br>
+👨‍💻 Full-Stack Developer | B.Tech Computer Engineering (CGPA 9.0)<br><br>Hands-on experience in Flutter, Firebase, Node.js, Express, MongoDB, React , Angular, and RESTful APIs.  <br>Worked on real-world projects like SalonXTracker, Meal Magic, and Nyaya Assistant (SIH 2023), covering authentication, CRUD operations, reporting, and performance optimization.<br><br>I believe good code should be simple, scalable, and meaningful.<br>
 
 
 ## 🌐 Socials:
